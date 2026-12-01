@@ -31,7 +31,7 @@ class CreateTest extends Migrator
      */
     protected string $name = 'test';
 
-    public function change()
+    public function up()
     {
         $builder = $this->builder('');
         $builder->integerIncrements();
