@@ -1,5 +1,9 @@
 ### 更新日志
 
+### v2.1.1
+
+删除dateTime的null参数，使用nullable设置是否为null
+
 #### v2.1.0
 
 **API 变更**（现有 migration 需按此调整）

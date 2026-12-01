@@ -538,12 +538,11 @@ class Builder
      * @param string $column
      * @param string|null $comment
      * @param int $precision 小数秒精度 0-6，> 0 时写入列定义
-     * @param bool $null
      * @return Column
      */
-    public function dateTime(string $column, string $comment = null, int $precision = 0, bool $null = false): Column
+    public function dateTime(string $column, string $comment = null, int $precision = 0): Column
     {
-        $options = compact('comment', 'null');
+        $options = compact('comment');
 
         if ($precision > 0) {
             $options['precision'] = $precision;
