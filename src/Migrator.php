@@ -160,7 +160,7 @@ class Migrator extends AbstractMigration
         }
 
         if ($soft_delete) {
-            $builder->dateTime('deleted_at', '删除时间', 0, true);
+            $builder->dateTime('deleted_at', '删除时间')->nullable();
         }
 
         $this->setBuilder($builder);

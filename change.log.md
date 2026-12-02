@@ -1,5 +1,9 @@
 ### 更新日志
 
+### v2.1.2
+
+修改创建deleted_at传递第四个字段的问题并且软删除允许为null
+
 ### v2.1.1
 
 删除dateTime的null参数，使用nullable设置是否为null
